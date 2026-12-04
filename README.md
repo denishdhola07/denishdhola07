@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm **Denish Dholakia**, a third-year B.E. student specializing in **Artificial Intelligence & Data Science**.
+I'm **Denish Dhola**, a third-year B.E. student specializing in **Artificial Intelligence & Data Science**.
 
 - 🔭 I'm currently working on software development and personal projects.
 - 🌱 I'm currently learning Machine Learning, Data Science, and improving my Python skills.
